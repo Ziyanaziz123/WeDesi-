@@ -410,3 +410,8 @@
     .stamp{padding:12px 18px;}
   }
   :focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px;}
+
+.nav-brand{display:flex;align-items:center;gap:10px;}
+.nav-logo-img{width:38px;height:38px;border-radius:50%;flex:0 0 38px;object-fit:cover;}
+.hero-logo-img{width:84px;height:84px;border-radius:50%;margin:0 auto 18px;object-fit:cover;border:2px solid var(--gold-dim);}
+.footer-logo-img{width:52px;height:52px;border-radius:50%;margin:0 auto 10px;object-fit:cover;}
